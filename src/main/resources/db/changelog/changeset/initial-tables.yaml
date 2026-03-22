@@ -1,0 +1,12 @@
+databaseChangeLog:
+  - changeSet:
+      id: initial-tables
+      author: Larionova
+      changes:
+        - sql:
+            sql: |-
+              INSERT INTO public.wallets (id, balance) 
+              VALUES 
+              ('eee8dc7f-5ee6-4215-ad78-17f99150d4f9', '1234.56'),
+              ('11d8d6f5-089a-48cd-971f-199ad8563304', '0.00'),
+              ('f9cd3acc-75f2-4d38-992d-725e66ec45d4', '123.21');

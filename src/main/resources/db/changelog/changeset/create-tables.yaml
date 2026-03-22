@@ -1,0 +1,31 @@
+databaseChangeLog:
+  - changeSet:
+      id: create-tables
+      author: Larionova
+      changes:
+      - createTable:
+          tableName: wallets
+          columns:
+            - column:
+                name: id
+                type: uuid
+                constraints:
+                  primaryKey: true
+                  nullable: false
+            - column:
+                name: balance
+                type: decimal(15,2)
+                constraints:
+                  nullable: false
+            - column:
+                name: created_at
+                type: timestamp with timezone
+                defaultValueComputed: CURRENT_TIMESTAMP
+                constraints:
+                  nullable: false
+            - column:
+                name: modified_at
+                type: timestamp with timezone
+                defaultValueComputed: CURRENT_TIMESTAMP
+                constraints:
+                  nullable: false
